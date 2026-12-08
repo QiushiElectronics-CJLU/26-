@@ -1,0 +1,141 @@
+{
+  "parts": {
+    "base": {
+      "valid": true,
+      "solids": 1,
+      "bbox_mm": [
+        40.0,
+        12.5,
+        30.0
+      ],
+      "volume_mm3": 7686.214165897117
+    },
+    "slider": {
+      "valid": true,
+      "solids": 1,
+      "bbox_mm": [
+        40.0,
+        12.0,
+        10.0
+      ],
+      "volume_mm3": 2709.914338326931
+    },
+    "nut_keeper": {
+      "valid": true,
+      "solids": 1,
+      "bbox_mm": [
+        10.4,
+        9.5,
+        1.2
+      ],
+      "volume_mm3": 90.35163956341727
+    },
+    "head_keeper": {
+      "valid": true,
+      "solids": 1,
+      "bbox_mm": [
+        12.0,
+        11.0,
+        3.3
+      ],
+      "volume_mm3": 305.11394913314797
+    },
+    "rear_support": {
+      "valid": true,
+      "solids": 1,
+      "bbox_mm": [
+        20.0,
+        12.5,
+        5.0
+      ],
+      "volume_mm3": 732.7681493397522
+    },
+    "screw": {
+      "valid": true,
+      "solids": 1,
+      "bbox_mm": [
+        7.0000002,
+        7.0000002,
+        32.00000010000009
+      ],
+      "volume_mm3": 369.5547959739414
+    },
+    "nut": {
+      "valid": true,
+      "solids": 1,
+      "bbox_mm": [
+        8.082903968654,
+        7.000000200000004,
+        3.2000002
+      ],
+      "volume_mm3": 102.04065804446482
+    }
+  },
+  "clearance_checks": {
+    "q=3.2:base/slider": 0,
+    "q=3.2:base/nut_keeper": 0,
+    "q=3.2:base/head_keeper": 0,
+    "q=3.2:base/rear_support": 0,
+    "q=3.2:slider/nut_keeper": 0,
+    "q=3.2:slider/head_keeper": 0,
+    "q=3.2:slider/rear_support": 0,
+    "q=3.2:nut_keeper/head_keeper": 0,
+    "q=3.2:nut_keeper/rear_support": 0,
+    "q=3.2:head_keeper/rear_support": 0,
+    "q=10.35:base/slider": 0,
+    "q=10.35:base/nut_keeper": 0,
+    "q=10.35:base/head_keeper": 0,
+    "q=10.35:base/rear_support": 0,
+    "q=10.35:slider/nut_keeper": 0,
+    "q=10.35:slider/head_keeper": 0,
+    "q=10.35:slider/rear_support": 0,
+    "q=10.35:nut_keeper/head_keeper": 0,
+    "q=10.35:nut_keeper/rear_support": 0,
+    "q=10.35:head_keeper/rear_support": 0,
+    "q=16.8:base/slider": 0,
+    "q=16.8:base/nut_keeper": 0,
+    "q=16.8:base/head_keeper": 0,
+    "q=16.8:base/rear_support": 0,
+    "q=16.8:slider/nut_keeper": 0,
+    "q=16.8:slider/head_keeper": 0,
+    "q=16.8:slider/rear_support": 0,
+    "q=16.8:nut_keeper/head_keeper": 0,
+    "q=16.8:nut_keeper/rear_support": 0,
+    "q=16.8:head_keeper/rear_support": 0,
+    "initial:base/slider": 0,
+    "initial:base/nut_keeper": 0,
+    "initial:base/head_keeper": 0,
+    "initial:base/screw": 0,
+    "initial:base/nut": 0,
+    "initial:base/rear_support": 0,
+    "initial:slider/nut_keeper": 0,
+    "initial:slider/head_keeper": 0,
+    "initial:slider/screw": 0,
+    "initial:slider/nut": 0,
+    "initial:slider/rear_support": 0,
+    "initial:nut_keeper/head_keeper": 0,
+    "initial:nut_keeper/screw": 0,
+    "initial:nut_keeper/nut": 0,
+    "initial:nut_keeper/rear_support": 0,
+    "initial:head_keeper/screw": 0,
+    "initial:head_keeper/nut": 0,
+    "initial:head_keeper/rear_support": 0,
+    "initial:screw/nut": 0,
+    "initial:screw/rear_support": 0,
+    "initial:nut/rear_support": 0
+  },
+  "rear_support_removed_insertion_checks": {
+    "q=-10:slider": 0,
+    "q=-10:nut_keeper": 0,
+    "q=-10:nut": 0,
+    "q=-5:slider": 0,
+    "q=-5:nut_keeper": 0,
+    "q=-5:nut": 0,
+    "q=0:slider": 0,
+    "q=0:nut_keeper": 0,
+    "q=0:nut": 0,
+    "q=3.2:slider": 0,
+    "q=3.2:nut_keeper": 0,
+    "q=3.2:nut": 0
+  }
+}

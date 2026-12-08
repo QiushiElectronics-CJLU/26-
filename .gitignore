@@ -1,0 +1,25 @@
+# Keil MDK build artifacts
+**/MDK-ARM/build/
+**/MDK-ARM/project/*.o
+**/MDK-ARM/project/*.d
+**/MDK-ARM/project/*.crf
+**/MDK-ARM/project/*.axf
+**/MDK-ARM/project/*.hex
+**/MDK-ARM/project/*.bin
+**/MDK-ARM/project/*.dep
+**/MDK-ARM/project/*.lst
+**/MDK-ARM/project/*.map
+**/MDK-ARM/project/*.htm
+**/MDK-ARM/project/*.lnp
+**/MDK-ARM/project/*.sct
+**/MDK-ARM/tests/*.exe
+**/MDK-ARM/tests/*.o
+*.uvguix.*.bak
+
+# SolidWorks lock files
+~$*
+
+# OS / Editor temp files
+Thumbs.db
+.DS_Store
+__pycache__/

@@ -1,0 +1,32 @@
+{
+  "M4_guide_base": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1,
+    "triangles": 1768
+  },
+  "M4_sliding_carriage": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1,
+    "triangles": 1152
+  },
+  "M4_nut_keeper": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1,
+    "triangles": 1032
+  },
+  "M4_head_keeper": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1,
+    "triangles": 1368
+  },
+  "M4_removable_rear_support": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected_solids": 1,
+    "triangles": 1048
+  }
+}

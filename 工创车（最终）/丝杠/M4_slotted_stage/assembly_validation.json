@@ -1,0 +1,217 @@
+{
+  "source_reference": "C:\\Users\\32146\\Desktop\\三轮工创\\标准件\\装配体2.SLDASM",
+  "guide_width_mm": 40,
+  "guide_length_mm": 30,
+  "carriage_length_mm": 10,
+  "guide_clearance_mm": 0.2,
+  "screw_pitch_mm": 0.7,
+  "position_mm": 10.35,
+  "position_range_mm": [
+    3.2,
+    16.8
+  ],
+  "screw_quarter_turn_test_deg": -89.99999999999739,
+  "components": {
+    "base": {
+      "name": "M4_guide_base-1",
+      "path": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_guide_base.SLDPRT",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "slider": {
+      "name": "M4_sliding_carriage-1",
+      "path": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_sliding_carriage.SLDPRT",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.010350000000000002,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "screw": {
+      "name": "M4_screw-1",
+      "path": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_screw.SLDPRT",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.00965,
+        3.469446951953614e-18,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "nut": {
+      "name": "M4_hex_nut-1",
+      "path": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_hex_nut.SLDPRT",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.00965,
+        0.012950000000000003,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "nut_keeper": {
+      "name": "M4_nut_keeper-1",
+      "path": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_nut_keeper.SLDPRT",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.011650000000000004,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "head_keeper": {
+      "name": "M4_head_keeper-1",
+      "path": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_head_keeper.SLDPRT",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.03,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "rear_support": {
+      "name": "M4_removable_rear_support-1",
+      "path": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_removable_rear_support.SLDPRT",
+      "transform": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.002,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "mates": [
+    {
+      "name": "Guide_Y",
+      "type": "MateCoincident"
+    },
+    {
+      "name": "Guide_X",
+      "type": "MateCoincident"
+    },
+    {
+      "name": "Carriage_position",
+      "type": "MateDistanceDim"
+    },
+    {
+      "name": "M4_axis_in_support_bores",
+      "type": "MateConcentric"
+    },
+    {
+      "name": "Screw_axial_position",
+      "type": "MateCoincident"
+    },
+    {
+      "name": "Nut_fixed_in_hex_pocket",
+      "type": "MateLock"
+    },
+    {
+      "name": "Nut_keeper_follows_carriage",
+      "type": "MateLock"
+    },
+    {
+      "name": "Head_retainer_fixed_to_base",
+      "type": "MateLock"
+    },
+    {
+      "name": "Removable_rear_support_fixed",
+      "type": "MateLock"
+    },
+    {
+      "name": "M4_screw_pitch_0p7",
+      "type": "MateScrew"
+    }
+  ],
+  "save": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0
+  }
+}

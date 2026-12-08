@@ -1,0 +1,24 @@
+{
+  "reopen_native_file": true,
+  "open_errors": 0,
+  "open_warnings": 0,
+  "resolved_components": 7,
+  "mate_count": 10,
+  "screw_pitch_mm": 0.7,
+  "linear_test_mm": 0.175,
+  "screw_rotation_test_deg": -89.9999999999992,
+  "references": {
+    "M4_sliding_carriage-1": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_sliding_carriage.SLDPRT",
+    "M4_guide_base-1": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_guide_base.SLDPRT",
+    "M4_screw-1": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_screw.SLDPRT",
+    "M4_hex_nut-1": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_hex_nut.SLDPRT",
+    "M4_head_keeper-1": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_head_keeper.SLDPRT",
+    "M4_removable_rear_support-1": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_removable_rear_support.SLDPRT",
+    "M4_nut_keeper-1": "C:\\Users\\32146\\Documents\\Codex\\2026-10-14\\w-x\\outputs\\M4_slotted_stage\\M4_nut_keeper.SLDPRT"
+  },
+  "save": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0
+  }
+}
